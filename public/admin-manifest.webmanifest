@@ -1,0 +1,37 @@
+{
+  "id": "/admin/",
+  "name": "Lexylabora Admin — Backoffice SaaS",
+  "short_name": "LexxAdmin",
+  "description": "Consola administrativa reservada da plataforma Lexylabora para gestão de clientes, licenças, capacidade, facturação e infraestrutura.",
+  "theme_color": "#0d1629",
+  "background_color": "#0d1629",
+  "display": "standalone",
+  "orientation": "any",
+  "scope": "/admin/",
+  "start_url": "/admin/?pwa=admin",
+  "launch_handler": {
+    "client_mode": "focus-existing"
+  },
+  "lang": "pt-AO",
+  "categories": ["business", "utilities"],
+  "icons": [
+    {
+      "src": "/admin-pwa-192x192.png?v=3",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/admin-pwa-512x512.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/admin-pwa-maskable-512x512.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

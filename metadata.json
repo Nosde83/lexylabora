@@ -1,0 +1,11 @@
+{
+  "name": "Remix LexyLabora — Gestão de RH, Disciplinar Laboral \u0026 Compliance ",
+  "description": "Plataforma de condução de processos disciplinares administrativos, advertências escritas com IA, gestão de trabalhadores e relatórios automatizados em conformidade com a Lei Geral do Trabalho de Angola (Lei n.º 12/23 de 27 de Dezembro).",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

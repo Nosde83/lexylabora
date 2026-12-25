@@ -1,0 +1,46 @@
+{
+  "releaseId": "2026.12.23.1",
+  "versionLabel": "v2.12.2",
+  "releaseDate": "23/12/2026",
+  "summary": "Actualização de estabilidade e novos fluxos documentais para Administração, RH e Portal do Trabalhador.",
+  "adminChanges": [
+    {
+      "kind": "actualizado",
+      "text": "Anexos na Ficha do Trabalhador: carregamento, pré-visualização, download e eliminação de ficheiros JPG, PNG e PDF."
+    },
+    {
+      "kind": "actualizado",
+      "text": "Encaminhamento directo dos Documentos Pessoais enviados pelos trabalhadores para a respectiva Ficha do Trabalhador."
+    },
+    {
+      "kind": "actualizado",
+      "text": "Criação e actualização automática da efeméride de aniversário da empresa ao gravar ou alterar a data de constituição nas Definições."
+    },
+    {
+      "kind": "corrigido",
+      "text": "Modais de confirmação ao apagar ou eliminar compactados e uniformizados em toda a aplicação."
+    },
+    {
+      "kind": "corrigido",
+      "text": "Auditoria com justificação obrigatória ao eliminar tarefas concluídas ou solicitações e emissão de PDF A4 com rodapé dinâmico das Definições."
+    }
+  ],
+  "workerChanges": [
+    {
+      "kind": "actualizado",
+      "text": "Documentos Pessoais agora podem ser encaminhados directamente pelos RH para a sua Ficha do Trabalhador."
+    },
+    {
+      "kind": "actualizado",
+      "text": "Histórico transparente de tarefas concluídas e solicitações eliminadas com a respectiva justificação do superior."
+    },
+    {
+      "kind": "corrigido",
+      "text": "Modais de confirmação ao apagar ou eliminar compactos e mais práticos em todo o Portal do Trabalhador."
+    },
+    {
+      "kind": "corrigido",
+      "text": "Formatação automática das publicações do Mural, registo de presença em convocatórias e descarga de declarações em PDF A4."
+    }
+  ]
+}

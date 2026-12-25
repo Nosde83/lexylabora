@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="pt-AO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lexylabora — Gestão de RH, Disciplina Laboral &amp; Compliance</title>
+    <meta
+      name="description"
+      content="Lexylabora: plataforma corporativa de Recursos Humanos, processos disciplinares em 6 fases, emissão de 32 documentos oficiais de RH com entrada por voz, fecho de contas e Sistema Offline Inteligente ligado à Legislação Laboral Vigente."
+    />
+    <meta name="author" content="Multimetas, Lda" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:site_name" content="Lexylabora" />
+    <meta property="og:locale" content="pt_AO" />
+    <meta property="og:title" content="Lexylabora — Gestão de RH, Disciplina Laboral &amp; Compliance" />
+    <meta
+      property="og:description"
+      content="Processos disciplinares em 6 fases, 32 documentos oficiais de RH com voz, fecho de contas A4 e Sistema Offline Inteligente ligado à Legislação."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/pwa-512x512.png" />
+    <meta property="og:image:alt" content="Lexylabora — Gestão de RH, Disciplina Laboral e Compliance" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lexylabora — Gestão de RH, Disciplina Laboral &amp; Compliance" />
+    <meta
+      name="twitter:description"
+      content="Gestão disciplinar, 32 modelos oficiais de RH com voz, fecho de contas e IA interna privada em conformidade com a Legislação Laboral Vigente."
+    />
+    <meta name="twitter:image" content="/pwa-512x512.png" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Lexylabora" />
+    <link id="pwa-manifest-link" rel="manifest" href="/manifest.webmanifest?v=3" />
+    <link id="pwa-favicon-shortcut" rel="shortcut icon" type="image/png" href="/pwa-192x192.png?v=3" />
+    <link id="pwa-favicon-192" rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png?v=3" />
+    <link id="pwa-apple-icon" rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Lexylabora",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, Windows, macOS, Android, iOS",
+        "inLanguage": ["pt-AO", "pt", "en", "fr", "es"],
+        "description": "Lexylabora: plataforma corporativa de gestão disciplinar em 6 fases, emissão de 32 documentos oficiais de Recursos Humanos com entrada por voz, cálculo de fecho de contas e Sistema Offline Inteligente em conformidade com a Legislação Laboral Vigente.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Multimetas, Lda"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "AOA",
+          "description": "Período experimental gratuito com planos empresariais configuráveis."
+        }
+      }
+    </script>
+    <style id="pwa-splash-critical-css">
+      #pwa-startup-splash {
+        --ll-splash-bg: #0f172a;
+        --ll-splash-glow: rgba(37, 99, 235, 0.22);
+        --ll-splash-ring: rgba(96, 165, 250, 0.34);
+        --ll-splash-accent: #60a5fa;
+        --ll-splash-sub: #cbd5e1;
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background-color: var(--ll-splash-bg);
+        background-image: radial-gradient(circle at 50% 42%, var(--ll-splash-glow) 0%, transparent 64%);
+        color: #ffffff;
+        overflow: hidden;
+        user-select: none;
+        -webkit-user-select: none;
+        opacity: 1;
+        transform: scale(1);
+        transition: opacity 380ms cubic-bezier(0.16, 1, 0.3, 1), transform 380ms cubic-bezier(0.16, 1, 0.3, 1);
+        will-change: opacity, transform;
+      }
+      #pwa-startup-splash.ll-splash-exit {
+        opacity: 0;
+        transform: scale(1.03);
+        pointer-events: none;
+      }
+      #pwa-startup-splash .ll-splash-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        max-width: 340px;
+      }
+      #pwa-startup-splash .ll-splash-icon-stage {
+        position: relative;
+        width: 112px;
+        height: 112px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 22px;
+      }
+      #pwa-startup-splash .ll-splash-halo {
+        position: absolute;
+        inset: -8px;
+        border-radius: 32px;
+        border: 1.5px solid var(--ll-splash-ring);
+        opacity: 0;
+        animation: llSplashHalo 2s cubic-bezier(0.16, 1, 0.3, 1) 180ms infinite;
+        will-change: transform, opacity;
+      }
+      #pwa-startup-splash .ll-splash-icon-frame {
+        position: relative;
+        width: 96px;
+        height: 96px;
+        border-radius: 24px;
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        box-shadow: 0 22px 48px rgba(0, 0, 0, 0.42);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: llSplashIconEnter 640ms cubic-bezier(0.22, 1, 0.36, 1) both;
+        will-change: transform, opacity;
+      }
+      #pwa-startup-splash .ll-splash-icon-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      #pwa-startup-splash .ll-splash-fallback-svg {
+        display: none;
+        width: 56px;
+        height: 56px;
+        color: #ffffff;
+      }
+      #pwa-startup-splash .ll-splash-title {
+        margin: 0;
+        font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+        font-size: clamp(1.9rem, 5vw, 2.4rem);
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        line-height: 1.1;
+        color: #ffffff;
+        animation: llSplashTextRise 560ms cubic-bezier(0.16, 1, 0.3, 1) 130ms both;
+        will-change: transform, opacity;
+      }
+      #pwa-startup-splash .ll-splash-subtitle {
+        margin: 8px 0 0;
+        font-family: "Public Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+        font-size: 0.8125rem;
+        font-weight: 500;
+        letter-spacing: 0.015em;
+        line-height: 1.4;
+        color: var(--ll-splash-sub);
+        animation: llSplashTextRise 560ms cubic-bezier(0.16, 1, 0.3, 1) 240ms both;
+        will-change: transform, opacity;
+      }
+      #pwa-startup-splash .ll-splash-track {
+        width: 148px;
+        height: 3px;
+        margin-top: 24px;
+        border-radius: 9999px;
+        background: rgba(255, 255, 255, 0.14);
+        overflow: hidden;
+        animation: llSplashTextRise 480ms cubic-bezier(0.16, 1, 0.3, 1) 300ms both;
+      }
+      #pwa-startup-splash .ll-splash-bar {
+        width: 100%;
+        height: 100%;
+        border-radius: 9999px;
+        background: var(--ll-splash-accent);
+        transform-origin: left center;
+        transform: scaleX(0);
+        animation: llSplashProgress 1150ms cubic-bezier(0.22, 1, 0.36, 1) 180ms forwards;
+        will-change: transform;
+      }
+      @keyframes llSplashIconEnter {
+        0% {
+          opacity: 0;
+          transform: translateY(10px) scale(0.8);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+      @keyframes llSplashHalo {
+        0% {
+          opacity: 0.55;
+          transform: scale(0.92);
+        }
+        100% {
+          opacity: 0;
+          transform: scale(1.24);
+        }
+      }
+      @keyframes llSplashTextRise {
+        0% {
+          opacity: 0;
+          transform: translateY(12px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes llSplashProgress {
+        0% {
+          transform: scaleX(0.08);
+        }
+        65% {
+          transform: scaleX(0.76);
+        }
+        100% {
+          transform: scaleX(1);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #pwa-startup-splash .ll-splash-halo {
+          animation: none !important;
+          display: none;
+        }
+        #pwa-startup-splash .ll-splash-icon-frame,
+        #pwa-startup-splash .ll-splash-title,
+        #pwa-startup-splash .ll-splash-subtitle,
+        #pwa-startup-splash .ll-splash-track {
+          animation: none !important;
+          opacity: 1 !important;
+          transform: none !important;
+        }
+        #pwa-startup-splash .ll-splash-bar {
+          animation: none !important;
+          transform: scaleX(1) !important;
+        }
+      }
+    </style>
+    <script>
+      (function () {
+        window.__LL_SPLASH_START_TS__ = typeof performance !== 'undefined' ? performance.now() : 0;
+
+        // Capture beforeinstallprompt immediately before lazy-loaded views (e.g. WorkerPortalView) mount
+        window.__LEXLABORA_DEFERRED_INSTALL_PROMPT__ = null;
+        window.addEventListener('beforeinstallprompt', function (event) {
+          event.preventDefault();
+          window.__LEXLABORA_DEFERRED_INSTALL_PROMPT__ = event;
+          window.dispatchEvent(new CustomEvent('lexlabora:pwa-installable'));
+        });
+        window.addEventListener('appinstalled', function () {
+          window.__LEXLABORA_DEFERRED_INSTALL_PROMPT__ = null;
+          window.dispatchEvent(new CustomEvent('lexlabora:pwa-installed'));
+        });
+
+        var path = (window.location.pathname || '/').toLowerCase();
+        var search = window.location.search || '';
+        var hash = (window.location.hash || '').toLowerCase();
+        var params = new URLSearchParams(search);
+        var pwaParam = (params.get('pwa') || '').toLowerCase();
+
+        var isStandalone =
+          (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+          window.navigator.standalone === true;
+
+        var detectRouteEnv = function () {
+          if (path === '/admin' || path.indexOf('/admin/') === 0 || params.has('admin') || hash === '#admin') {
+            return 'admin';
+          }
+          if (path === '/worker' || path.indexOf('/worker/') === 0 || params.has('worker') || hash === '#worker') {
+            return 'worker';
+          }
+          return 'client';
+        };
+
+        var activeEnv = detectRouteEnv();
+
+        // When running as an installed standalone PWA, strictly lock this window to its origin environment
+        if (isStandalone) {
+          var LOCK_KEY = 'lexlabora_pwa_locked_env_v1';
+          var lockedEnv = null;
+          try {
+            lockedEnv = window.sessionStorage.getItem(LOCK_KEY);
+          } catch (e) {}
+
+          if (lockedEnv !== 'admin' && lockedEnv !== 'worker' && lockedEnv !== 'client') {
+            if (pwaParam === 'admin' || pwaParam === 'worker' || pwaParam === 'client') {
+              lockedEnv = pwaParam;
+            } else {
+              lockedEnv = activeEnv;
+            }
+            try {
+              window.sessionStorage.setItem(LOCK_KEY, lockedEnv);
+            } catch (e) {}
+          }
+
+          var expectedPrefix =
+            lockedEnv === 'admin'
+              ? '/admin/'
+              : lockedEnv === 'worker'
+              ? '/worker/'
+              : '/app/';
+          var entryUrl =
+            lockedEnv === 'admin'
+              ? '/admin/?pwa=admin'
+              : lockedEnv === 'worker'
+              ? '/worker/?pwa=worker'
+              : '/app/?pwa=client';
+
+          if (lockedEnv !== activeEnv || path.indexOf(expectedPrefix) !== 0) {
+            try {
+              window.history.replaceState({}, '', entryUrl);
+              path = expectedPrefix;
+            } catch (e) {}
+          }
+          activeEnv = lockedEnv;
+        }
+
+        var isInsideScopedPwaPath =
+          path === '/admin' ||
+          path.indexOf('/admin/') === 0 ||
+          path === '/worker' ||
+          path.indexOf('/worker/') === 0 ||
+          path === '/app' ||
+          path.indexOf('/app/') === 0;
+
+        var isStaticPublicPage =
+          !isStandalone &&
+          (path === '/privacy' ||
+            path === '/terms' ||
+            path === '/manual' ||
+            path === '/manual-lexlabora' ||
+            params.has('sign'));
+
+        var cfg =
+          activeEnv === 'admin'
+            ? {
+                title: 'Lexylabora Admin — Backoffice SaaS',
+                appleTitle: 'LexxAdmin',
+                themeColor: '#0d1629',
+                icon: '/admin-pwa-192x192.png?v=3',
+                splashIcon: '/admin-pwa-512x512.png?v=3',
+                appleIcon: '/admin-apple-touch-icon.png?v=3',
+                manifest: '/admin-manifest.webmanifest?v=3',
+                splashBg: '#0d1629',
+                splashGlow: 'rgba(59, 130, 246, 0.24)',
+                splashRing: 'rgba(147, 197, 253, 0.36)',
+                splashAccent: '#60a5fa',
+                splashSubColor: '#cbd5e1',
+                splashSubtitle: 'Consola Administrativa · LexxAdmin',
+              }
+            : activeEnv === 'worker'
+            ? {
+                title: 'Lexylabora — Portal do Trabalhador',
+                appleTitle: 'LexxWorker',
+                themeColor: '#065f46',
+                icon: '/worker-pwa-192x192.png?v=3',
+                splashIcon: '/worker-pwa-512x512.png?v=3',
+                appleIcon: '/worker-apple-touch-icon.png?v=3',
+                manifest: '/worker-manifest.webmanifest?v=3',
+                splashBg: '#042f24',
+                splashGlow: 'rgba(16, 185, 129, 0.26)',
+                splashRing: 'rgba(110, 231, 183, 0.36)',
+                splashAccent: '#34d399',
+                splashSubColor: '#d1fae5',
+                splashSubtitle: 'Portal do Trabalhador · LexxWorker',
+              }
+            : {
+                title: 'Lexylabora — Gestão de RH, Disciplina Laboral & Compliance',
+                appleTitle: 'Lexylabora',
+                themeColor: '#0f172a',
+                icon: '/pwa-192x192.png?v=3',
+                splashIcon: '/pwa-512x512.png?v=3',
+                appleIcon: '/apple-touch-icon.png?v=3',
+                manifest: '/manifest.webmanifest?v=3',
+                splashBg: '#0f172a',
+                splashGlow: 'rgba(37, 99, 235, 0.22)',
+                splashRing: 'rgba(96, 165, 250, 0.34)',
+                splashAccent: '#60a5fa',
+                splashSubColor: '#cbd5e1',
+                splashSubtitle: 'Gestão de RH, Disciplina Laboral & Compliance',
+              };
+
+        var applySplashTheme = function () {
+          var splash = document.getElementById('pwa-startup-splash');
+          if (!splash) return;
+          if (isStaticPublicPage) {
+            splash.parentNode && splash.parentNode.removeChild(splash);
+            return;
+          }
+          splash.style.setProperty('--ll-splash-bg', cfg.splashBg);
+          splash.style.setProperty('--ll-splash-glow', cfg.splashGlow);
+          splash.style.setProperty('--ll-splash-ring', cfg.splashRing);
+          splash.style.setProperty('--ll-splash-accent', cfg.splashAccent);
+          splash.style.setProperty('--ll-splash-sub', cfg.splashSubColor);
+          var img = document.getElementById('ll-splash-icon');
+          if (img && img.getAttribute('src') !== cfg.splashIcon) {
+            img.setAttribute('src', cfg.splashIcon);
+          }
+          var sub = document.getElementById('ll-splash-subtitle');
+          if (sub) {
+            sub.textContent = cfg.splashSubtitle;
+          }
+        };
+
+        var applyHead = function () {
+          document.title = cfg.title;
+          var appleTitle = document.querySelector('meta[name="apple-mobile-web-app-title"]');
+          if (appleTitle) appleTitle.setAttribute('content', cfg.appleTitle);
+          var themeMeta = document.querySelector('meta[name="theme-color"]');
+          if (themeMeta) themeMeta.setAttribute('content', cfg.themeColor);
+
+          var iconLinks = document.querySelectorAll('link[rel="icon"], link[rel="shortcut icon"]');
+          for (var i = 0; i < iconLinks.length; i++) {
+            iconLinks[i].setAttribute('href', cfg.icon);
+          }
+          var appleIcon = document.querySelector('link[rel="apple-touch-icon"]');
+          if (appleIcon) appleIcon.setAttribute('href', cfg.appleIcon);
+
+          var manifests = document.querySelectorAll('link[rel="manifest"]');
+          if (!isInsideScopedPwaPath && !isStandalone) {
+            for (var k = 0; k < manifests.length; k++) {
+              manifests[k].parentNode && manifests[k].parentNode.removeChild(manifests[k]);
+            }
+          } else if (manifests.length === 0) {
+            var l = document.createElement('link');
+            l.id = 'pwa-manifest-link';
+            l.rel = 'manifest';
+            l.href = cfg.manifest;
+            document.head.appendChild(l);
+          } else {
+            manifests[0].setAttribute('href', cfg.manifest);
+            for (var j = 1; j < manifests.length; j++) {
+              manifests[j].parentNode && manifests[j].parentNode.removeChild(manifests[j]);
+            }
+          }
+
+          applySplashTheme();
+        };
+
+        window.__LL_APPLY_SPLASH_ENV__ = applySplashTheme;
+
+        applyHead();
+        document.addEventListener('DOMContentLoaded', applyHead);
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-900 selection:text-white">
+    <div id="pwa-startup-splash" role="status" aria-label="A carregar Lexylabora">
+      <div class="ll-splash-inner">
+        <div class="ll-splash-icon-stage">
+          <div class="ll-splash-halo" aria-hidden="true"></div>
+          <div class="ll-splash-icon-frame">
+            <img
+              id="ll-splash-icon"
+              src="/pwa-512x512.png?v=3"
+              alt="Lexylabora"
+              onerror="this.style.display='none';var svg=document.getElementById('ll-splash-fallback-svg');if(svg)svg.style.display='block';"
+            />
+            <svg
+              id="ll-splash-fallback-svg"
+              class="ll-splash-fallback-svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="M9 12l2 2 4-4" />
+            </svg>
+          </div>
+        </div>
+        <h1 class="ll-splash-title">Lexylabora</h1>
+        <p id="ll-splash-subtitle" class="ll-splash-subtitle">
+          Gestão de RH, Disciplina Laboral &amp; Compliance
+        </p>
+        <div class="ll-splash-track" aria-hidden="true">
+          <div class="ll-splash-bar"></div>
+        </div>
+      </div>
+    </div>
+    <script>
+      if (window.__LL_APPLY_SPLASH_ENV__) {
+        window.__LL_APPLY_SPLASH_ENV__();
+      }
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
